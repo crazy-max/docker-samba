@@ -1,8 +1,8 @@
 # syntax=docker/dockerfile:1
 
 # renovate: datasource=custom.alpine-samba depName=alpine
-ARG ALPINE_VERSION=3.24
-ARG SAMBA_VERSION=4.23.8-r0
+ARG ALPINE_VERSION=3.25
+ARG SAMBA_VERSION=4.23.10-r0
 
 # renovate: datasource=git-refs depName=crazy-max/wsdd2 ref=fix-msghdr
 ARG WSDD2_VERSION=0098d86d2998cff056ec19e734e17bf99d5314ae
